@@ -5,7 +5,7 @@ version: 2.1.0
 description: Native-default voice bridge with experimental Smart MiniCPM and Hermes text reasoning.
 author: Hermes plugin contributors
 kind: standalone
-license: MIT
+license: LicenseRef-MITNC-1.1
 tags:
   - audio
   - desktop
