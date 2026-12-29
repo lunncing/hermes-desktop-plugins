@@ -58,4 +58,11 @@ Historical v2/v3 snapshots for the navigator are classified under [`archive/`](a
 
 ## License
 
-MIT - see [LICENSE](LICENSE).
+NoWr's original plugin code and documentation in this version use the
+[MIT + No Capture License (MITNC-1.1)](LICENSE). This is a source-available
+license, not the standard MIT License. Keep the included `LICENSE` when
+copying or distributing an individual plugin.
+
+Hermes Agent, third-party packages, external models and model weights retain
+their own terms. Earlier MIT-licensed versions and the historical snapshots
+under [`archive/`](archive/LICENSE) retain their original MIT license.
